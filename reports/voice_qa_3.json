@@ -1,0 +1,142 @@
+[
+ {
+  "id": "c7b",
+  "text": "Small things. He had never once thought of them as being touched.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "small things he had never once thought of them as being touched",
+   "medium.en": "small things he had never once thought of them as being touched"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8b",
+  "text": "Day one hundred and seventy. Outside a shop, a big brown dog leans its whole weight on his leg.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 3.03,
+  "heard": {
+   "large-v3": "day one hundred and seventy outside a shop a big brown dog leans its whole weight on his leg",
+   "medium.en": "day one hundred and seventy outside a shop a big brown dog leans its whole weight on his leg"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8c",
+  "text": "He misses two buses for that dog.",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.08,
+  "heard": {
+   "large-v3": "he misses two buses for that dog",
+   "medium.en": "he misses two buses for that dog"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7b",
+  "text": "And there's no way to say it out loud. Try it. Try saying it at work.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.7,
+  "heard": {
+   "large-v3": "and there's no way to say it out loud try it try saying it at work",
+   "medium.en": "and there's no way to say it out loud try it try saying it at work"
+  },
+  "ok": true
+ },
+ {
+  "id": "g15b",
+  "text": "She says it the way people talk about the weather.",
+  "dur": 2.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "she says it the way people talk about the weather",
+   "medium.en": "she says it the way people talk about the weather"
+  },
+  "ok": true
+ },
+ {
+  "id": "h0b",
+  "text": "She tells him about Peter, who snored, and who always had the coldest feet in the bed.",
+  "dur": 4.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.54,
+  "heard": {
+   "large-v3": "she tells him about peter who snored and who always had the coldest feet in the bed",
+   "medium.en": "she tells him about peter who snored and who always had the coldest feet in the bed"
+  },
+  "ok": true
+ },
+ {
+  "id": "h0c",
+  "text": "She'd give anything for those cold feet.",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.08,
+  "heard": {
+   "large-v3": "she'd give anything for those cold feet",
+   "medium.en": "she'd give anything for those cold feet"
+  },
+  "ok": true
+ },
+ {
+  "id": "h8b",
+  "text": "He had a speech ready. He practised it on the plane. He can't find a single word of it.",
+  "dur": 5.33,
+  "both_missed": [
+   "practised"
+  ],
+  "extra_both": [
+   "practiced"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 3.56,
+  "heard": {
+   "large-v3": "he had a speech ready he practiced it on the plane he can't find a single word of it",
+   "medium.en": "he had a speech ready he practiced it on the plane he can't find a single word of it"
+  },
+  "ok": false
+ }
+]
