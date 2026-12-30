@@ -1,0 +1,199 @@
+[
+  {
+    "id": "a0",
+    "text": "It's the last train home, and Dan is trying not to breathe.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "It's the last train home, and Dan is trying not to breathe.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "Eat something green. And call me.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 3.93,
+        "words_heard": 1.0,
+        "heard": "Eat something green and call me and pull me",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "Eat something green and call me.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "c0",
+    "text": "Day thirty. Nothing is wrong.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 2.67,
+        "words_heard": 0.8,
+        "heard": "Day 30. Nothing is wrong.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 2.27,
+        "words_heard": 0.8,
+        "heard": "Day 30. Nothing is wrong.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 2.6,
+        "words_heard": 0.8,
+        "heard": "Day 30. Nothing is wrong.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "text": "Day sixty. He's cold. He turns up the heating.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.07,
+        "words_heard": 0.889,
+        "heard": "Day 60. He's cold. He turns up the heating.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "When it stops arriving, there is no alarm. Your stomach tells you when it's empty. Your skin just goes quiet.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 1.0,
+        "heard": "When it stops arriving, there is no alarm. Your stomach tells you when it's empty. Your skin just goes quiet.",
+        "gen_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "My friend. There's nothing left to cut.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "My friend, there's nothing left to cut.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "Good. Yeah. Busy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 6.73,
+        "words_heard": 1.0,
+        "heard": "Good.  Yeah. Busy.",
+        "gen_s": 5.9
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "Good. Yeah. Busy.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "She gets on at Mill Road. Seventy, maybe more. One button in the wrong hole. A bag of oranges.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 0.947,
+        "heard": "She gets on at Mill Road. 70 maybe more. One button in the wrong hole. A bag of oranges.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "g9",
+    "text": "Then the next one. And the next one.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "Then the next one, and the next one.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "h0",
+    "text": "There's no train back. They wait for the night bus, and they share an orange.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "There's no train back. They wait for the night bus and they share an orange.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "h8",
+    "text": "Nothing. Nothing's wrong, Mom.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "Nothing. Nothing's wrong, Mom.",
+        "gen_s": 3.5
+      }
+    ]
+  }
+]
