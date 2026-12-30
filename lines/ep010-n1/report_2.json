@@ -1,0 +1,17 @@
+[
+  {
+    "id": "d8c",
+    "text": "He misses two buses for that dog.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "He misses two buses for that dog.",
+        "gen_s": 3.2
+      }
+    ]
+  }
+]
