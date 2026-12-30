@@ -15,7 +15,14 @@ Dan, Ruth, Sam and the others are invented. The animation is original and the na
 If you feel alone tonight, tell one person. And if it feels like too much, there are people who answer: in the US, call or text 988. In the UK and Ireland, call Samaritans on 116 123. Elsewhere: findahelpline.com.
 
 CHAPTERS
-{{CH}}
+0:00 The last train
+0:35 Day zero
+1:18 Ninety seconds
+2:05 The slow nerves
+3:05 Christmas on a screen
+3:59 Good. Busy.
+4:55 Is anyone sitting here?
+6:22 Go first
 
 WHAT IT IS BASED ON
 [S1] The slow nerves (C-tactile fibres) and a stroke of 1 to 10 cm per second: Löken, Wessberg, Morrison, McGlone & Olausson, "Coding of pleasant touch by unmyelinated afferents in humans", Nature Neuroscience, 2009

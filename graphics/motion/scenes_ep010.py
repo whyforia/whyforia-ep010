@@ -417,3 +417,6 @@ def _(c,t,d): grad(c,hexc("8796AC"),hexc("66768F"),0,H); rrect(c,1060,130,760,56
 def _(c,t,d): grad(c,hexc("33406E"),hexc("1A2346"),0,H); glowc(c,960,520,700,AMB2,.35); u=ease_in_out(clamp(t/(d*.7))); [ (c.save(),c.translate(960+q*(470-60*u),930-40*u+4*math.sin(t*8+q)),c.scale(-q,1),openhand(c,0,0,1.45,SKIN["danj"],-.18,sleeve=hexc("39465F")),c.restore()) for q in(-1,1)]
 @shot("h5",1)
 def _(c,t,d): grad(c,hexc("F2A66B"),hexc("FFE1A8"),0,H); glowc(c,960,900,900,WHITE,.5); skyline(c,t,860,seed=9,col=hexc("8E6F8E"),lit=0); c.rectangle(0,860,W,220); rgba(c,hexc("6E5A78")); c.fill(); line(c,0,860,W,860,INK,8); walker(c,"danj",t,d,640,1180,1030,.70,mood="smile",look=(.3,-.05))
+
+@shot("b8",1)
+def _(c,t,d): flat10(c,t,"day",box=True); person(c,"dan",1010,1150,.86,mood="smile" if t<d*.65 else "flat",look=(-.45,.15),t=t,pose="wave" if t<d*.7 else "stand"); table(c,930,hexc("A9744A")); c.save(); c.translate(560,930); rrect(c,-230,-330,460,310,26); fillstroke(c,hexc("8F9AB4"),13); circle(c,0,-180,30,hexc("C9D1E0"),INK,8); rrect(c,-290,-26,580,30,14); fillstroke(c,hexc("6E7896"),11); c.restore()
