@@ -1,0 +1,183 @@
+[
+  {
+    "id": "a6",
+    "text": "This is how you lose something so slowly that you never hear it go.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "This is how you lose something so slowly that you never hear it go.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "The job is good. The pay is good. The team is lovely. They all live inside a rectangle.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "The job is good. The pay is good. The team is lovely. They all live inside a rectangle.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "Nobody told him what the ninety seconds were made of.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.07,
+        "words_heard": 0.9,
+        "heard": "Nobody told him what the 90 seconds were made of.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "Nobody teaches us that speed. Ask a mother to stroke her baby's arm, and that's the speed she picks.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "Nobody teaches us that speed.  Ask a mother to stroke her baby's arm,  and that's the speed she picks.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "A thousand miles away, his mom puts her hand on hers. He's already gone to get a drink. He never sees it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 0.955,
+        "heard": "A thousand miles away, his mum puts her hand on hers.  He's already gone to get a drink. He never sees it.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "How are you, man?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 2.53,
+        "words_heard": 0.75,
+        "heard": "How are you men?",
+        "gen_s": 2.6
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 7.27,
+        "words_heard": 0.75,
+        "heard": "How were you, man?  One, then.  I were you, man.",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 247,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "How are you, man?",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "f9",
+    "text": "And Dan, who has wanted this for more than a year, gives her his hand.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.93,
+        "words_heard": 1.0,
+        "heard": "And Dan, who has wanted this for more than a year, gives her his hand.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "And Dan, who hasn't cried since he was eleven, looks very hard at an advert for car insurance.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 0.944,
+        "heard": "And Dan, who hasn't cried since he was 11, looks very hard at an advert for car insurance.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "g15",
+    "text": "My husband's been gone four years. You're the first shoulder.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 0.9,
+        "heard": "My husband's been gone for years. You're the first shoulder.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "text": "On Friday he flies home. He doesn't tell anyone. He just knocks.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "On Friday, he flies home. He doesn't tell anyone. He just knocks.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "h14",
+    "text": "You don't need the right words. It was never about words.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "You don't need the right words. It was never about words.",
+        "gen_s": 3.0
+      }
+    ]
+  }
+]
