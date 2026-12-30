@@ -1,0 +1,183 @@
+[
+  {
+    "id": "a5",
+    "text": "Nobody died. Nobody left him. He isn't sick, and he isn't strange. He just moved for a job.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.47,
+        "words_heard": 1.0,
+        "heard": "Nobody died. Nobody left him. He isn't sick and he isn't strange. He just moved for a job.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "New city. New flat. The front door has a code, so nobody ever has to knock.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "New city. New flat.  The front door has a code, so nobody ever has to knock.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "Every one of these things saves him ninety seconds.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 0.889,
+        "heard": "Every one of these things saves him 90 seconds.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "They answer best to one thing. A warm hand, moving slowly, at about three centimetres a second.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 0.882,
+        "heard": "They answer best to one thing, a warm hand, moving slowly at about 3 centimeters a second.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "e2",
+    "text": "When nobody's talking, he puts his hand flat on the screen. He feels stupid. He takes it away.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "When nobody's talking, he puts his hand flat on the screen. He feels stupid. He takes it away.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "f0",
+    "text": "Day three hundred and five. Sam calls.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 0.429,
+        "heard": "Day 305, SAM calls.",
+        "gen_s": 3.7
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 2.87,
+        "words_heard": 0.429,
+        "heard": "Day 305. Sam calls.",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 2.8,
+        "words_heard": 0.429,
+        "heard": "Day 305, Sam calls.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "text": "Day four hundred. Someone from the rectangle comes to visit. She opens her arms.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.4,
+        "words_heard": 0.857,
+        "heard": "Day 400. Someone from the rectangle comes to visit. She opens her arms.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "Then the warmth comes through the coat. Slowly. Like somebody turning the lights on, one by one, in a house that's been empty for a year.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.8,
+        "words_heard": 1.0,
+        "heard": "Then the warmth comes through the coat, slowly, like somebody turning the lights on one by  one in a house that's been empty for a year.",
+        "gen_s": 7.0
+      }
+    ]
+  },
+  {
+    "id": "g14",
+    "text": "He opens his mouth, and nothing comes out. So she looks at him. Properly.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "He opens his mouth and nothing comes out, so she looks at him, properly.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "And somewhere, a number that nobody else could see goes back to zero.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "And somewhere, a number that nobody else could see goes back to zero.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "h13",
+    "text": "Somebody near you is counting too. They won't tell you. They'll say, good, busy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "Somebody near you is counting too. They won't tell you. They'll say good busy",
+        "gen_s": 5.3
+      }
+    ]
+  }
+]
