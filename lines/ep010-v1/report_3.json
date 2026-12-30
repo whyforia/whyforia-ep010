@@ -1,0 +1,199 @@
+[
+  {
+    "id": "a3",
+    "text": "His arm is numb. His phone is ringing. He will not move.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.8,
+        "words_heard": 1.0,
+        "heard": "His arm is numb. His phone is ringing. He will not move.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "Sam gives him two slaps on the back. The official hug of men who have something to say, and won't.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "Sam gives him two slaps on the back, the official hug of men who have something to say and won't.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "text": "He says it to an elevator.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.87,
+        "words_heard": 1.0,
+        "heard": "He says it to an elevator.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "You have fast nerves. They tell you hot. They tell you sharp. They tell you now.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "You have fast nerves. They tell you hot. They tell you sharp. They tell you now.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "e0",
+    "text": "Day two hundred and three is Christmas. It snows, and it snows, and his flight is cancelled.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.47,
+        "words_heard": 0.824,
+        "heard": "Day 203 is Christmas. It snows and it snows, and his flight is cancelled.",
+        "gen_s": 5.1
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.824,
+        "heard": "Day 203 is Christmas. It snows and it snows, and his flight is cancelled.",
+        "gen_s": 4.6
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.87,
+        "words_heard": 0.824,
+        "heard": "Day 203 is Christmas. It snows, and it snows, and his flight is cancelled.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "He doesn't let himself count it. He paid for it, he thinks. So the number goes on.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 1.0,
+        "heard": "He doesn't let himself count it.  He paid for it, he thinks.  So the number goes on.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "One in four. They sit across from each other on the bus, with a bag on the seat next to them.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 0.857,
+        "heard": "They sit across from each other on the bus, with a bag on the seat next to them.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "Two stops later, her head tips over. It lands on his shoulder, and it weighs almost nothing.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 1.0,
+        "heard": "Two stops later, her head tips over.  It lands on his shoulder, and it weighs almost nothing.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "g12",
+    "text": "End of the line.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "End of the line.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "I thought you'd never ask.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "I thought you'd never ask in five.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 18.07,
+        "words_heard": 1.0,
+        "heard": "I thought you'd never ask a jade, shecked you'd, never ask two guy, g-e-f-f-i, what, you'd, never, eyes.  I thought you'd never ask...",
+        "gen_s": 11.4
+      },
+      {
+        "seed": 211,
+        "ok": true,
+        "dur_s": 1.67,
+        "words_heard": 1.0,
+        "heard": "I thought you'd never ask.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "h11",
+    "text": "Okay. Okay, buddy. You can...",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "okay okay buddy you can",
+        "gen_s": 3.6
+      }
+    ]
+  }
+]
