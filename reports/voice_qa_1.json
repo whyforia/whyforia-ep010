@@ -1,0 +1,1522 @@
+[
+ {
+  "id": "a0",
+  "text": "It's the last train home, and Dan is trying not to breathe.",
+  "dur": 3.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.46,
+  "heard": {
+   "large-v3": "it's the last train home and dan is trying not to breathe",
+   "medium.en": "it's the last train home and dan is trying not to breathe"
+  },
+  "ok": true
+ },
+ {
+  "id": "a1",
+  "text": "A woman he has never met has fallen asleep on his shoulder.",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "a woman he has never met has fallen asleep on his shoulder",
+   "medium.en": "a woman he has never met has fallen asleep on his shoulder"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "His stop was eleven minutes ago. He watched it go by.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "his stop was eleven minutes ago he watched it go by",
+   "medium.en": "his stop was eleven minutes ago he watched it go by"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "His arm is numb. His phone is ringing. He will not move.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "his arm is numb his phone is ringing he will not move",
+   "medium.en": "his arm is numb his phone is ringing he will not move"
+  },
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "text": "Because this is the first time anyone has touched him in four hundred and eleven days.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.64,
+  "heard": {
+   "large-v3": "because this is the first time anyone has touched him in four hundred and eleven days",
+   "medium.en": "because this is the first time anyone has touched him in four hundred and eleven days"
+  },
+  "ok": true
+ },
+ {
+  "id": "a5",
+  "text": "Nobody died. Nobody left him. He isn't sick, and he isn't strange. He just moved for a job.",
+  "dur": 6.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.78,
+  "heard": {
+   "large-v3": "nobody died nobody left him he isn't sick and he isn't strange he just moved for a job",
+   "medium.en": "nobody died nobody left him he isn't sick and he isn't strange he just moved for a job"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "text": "This is how you lose something so slowly that you never hear it go.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.68,
+  "heard": {
+   "large-v3": "this is how you lose something so slowly that you never hear it go",
+   "medium.en": "this is how you lose something so slowly that you never hear it go"
+  },
+  "ok": true
+ },
+ {
+  "id": "b0",
+  "text": "Day zero is an airport. His mom hugs him, for a bit too long.",
+  "dur": 4.2,
+  "both_missed": [
+   "mom"
+  ],
+  "extra_both": [
+   "mum"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "day zero is an airport his mum hugs him for a bit too long",
+   "medium.en": "day zero is an airport his mum hugs him for a bit too long"
+  },
+  "ok": false
+ },
+ {
+  "id": "b1",
+  "text": "Eat something green. And call me.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.0,
+  "heard": {
+   "large-v3": "eat something green and call me",
+   "medium.en": "eat something green and call me"
+  },
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "text": "Mom. People are looking.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 1.33,
+  "heard": {
+   "large-v3": "mom people are looking",
+   "medium.en": "mom people are looking"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "He lets go first. Remember that. He lets go first.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "he lets go first remember that he lets go first",
+   "medium.en": "he lets go first remember that he lets go first"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "Sam gives him two slaps on the back. The official hug of men who have something to say, and won't.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.85,
+  "heard": {
+   "large-v3": "sam gives him two slaps on the back the official hug of men who have something to say and won't",
+   "medium.en": "sam gives him two slaps on the back the official hug of men who have something to say and won't"
+  },
+  "ok": true
+ },
+ {
+  "id": "b5",
+  "text": "See you at Christmas, big guy.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.22,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "see you at christmas big guy",
+   "medium.en": "see you at christmas big guy"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "text": "New city. New flat. The front door has a code, so nobody ever has to knock.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.08,
+  "heard": {
+   "large-v3": "new city new flat the front door has a code so nobody ever has to knock",
+   "medium.en": "new city new flat the front door has a code so nobody ever has to knock"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7",
+  "text": "The job is good. The pay is good. The team is lovely. They all live inside a rectangle.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "the job is good the pay is good the team is lovely they all live inside a rectangle",
+   "medium.en": "the job is good the pay is good the team is lovely they all live inside a rectangle"
+  },
+  "ok": true
+ },
+ {
+  "id": "b8",
+  "text": "Nobody shakes hands in a rectangle. They wave.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "nobody shakes hands in a rectangle they wave",
+   "medium.en": "nobody shakes hands in a rectangle they wave"
+  },
+  "ok": true
+ },
+ {
+  "id": "c0",
+  "text": "Day thirty. Nothing is wrong.",
+  "dur": 2.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.02,
+  "heard": {
+   "large-v3": "day thirty nothing is wrong",
+   "medium.en": "day thirty nothing is wrong"
+  },
+  "ok": true
+ },
+ {
+  "id": "c1",
+  "text": "His dinner comes to the door. There's a knock, and when he opens, there's only the bag.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "his dinner comes to the door there's a knock and when he opens there's only the bag",
+   "medium.en": "his dinner comes to the door there's a knock and when he opens there's only the bag"
+  },
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "text": "Thank you!",
+  "dur": 2.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 1.0,
+  "heard": {
+   "large-v3": "thank you",
+   "medium.en": "thank you"
+  },
+  "ok": false
+ },
+ {
+  "id": "c3",
+  "text": "He says it to an elevator.",
+  "dur": 1.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.21,
+  "heard": {
+   "large-v3": "he says it to an elevator",
+   "medium.en": "he says it to an elevator"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "text": "The shop has machines instead of people. The bar has a code on the table. The gym has forty people in it, and eighty headphones.",
+  "dur": 7.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "the shop has machines instead of people the bar has a code on the table the gym has forty people in it and eighty headphones",
+   "medium.en": "the shop has machines instead of people the bar has a code on the table the gym has forty people in it and eighty headphones"
+  },
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "text": "Every one of these things saves him ninety seconds.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.55,
+  "heard": {
+   "large-v3": "every one of these things saves in ninety seconds",
+   "medium.en": "every one of these things saves him ninety seconds"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "text": "Nobody told him what the ninety seconds were made of.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.19,
+  "heard": {
+   "large-v3": "nobody told him what the ninety seconds were made of",
+   "medium.en": "nobody told him what the ninety seconds were made of"
+  },
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "text": "A hand giving him his change. A shoulder in a crowd. Somebody saying sorry, with a palm on his arm.",
+  "dur": 5.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.37,
+  "heard": {
+   "large-v3": "a hand giving him his change a shoulder in a crowd somebody saying sorry with a palm on his arm",
+   "medium.en": "a hand giving him his change a shoulder in a crowd somebody saying sorry with a palm on his arm"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "text": "Day sixty. He's cold. He turns up the heating.",
+  "dur": 3.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.65,
+  "heard": {
+   "large-v3": "day sixty he's cold he turns up the heating",
+   "medium.en": "day sixty he's cold he turns up the heating"
+  },
+  "ok": true
+ },
+ {
+  "id": "c9",
+  "text": "It isn't that kind of cold.",
+  "dur": 1.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.11,
+  "heard": {
+   "large-v3": "it isn't that kind of cold",
+   "medium.en": "it isn't that kind of cold"
+  },
+  "ok": true
+ },
+ {
+  "id": "d0",
+  "text": "There is something strange in your skin.",
+  "dur": 2.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.39,
+  "heard": {
+   "large-v3": "there is something strange in your skin",
+   "medium.en": "there is something strange in your skin"
+  },
+  "ok": true
+ },
+ {
+  "id": "d1",
+  "text": "You have fast nerves. They tell you hot. They tell you sharp. They tell you now.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "you have fast nerves they tell you hot they tell you sharp they tell you now",
+   "medium.en": "you have fast nerves they tell you hot they tell you sharp they tell you now"
+  },
+  "ok": true
+ },
+ {
+  "id": "d2",
+  "text": "And then you have slow ones. They're almost useless. They can't tell you what touched you.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.7,
+  "heard": {
+   "large-v3": "and then you have slow ones they're almost useless they can't tell you what touched you",
+   "medium.en": "and then you have slow ones they're almost useless they can't tell you what touched you"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3",
+  "text": "They answer best to one thing. A warm hand, moving slowly, at about three centimetres a second.",
+  "dur": 6.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.6,
+  "heard": {
+   "large-v3": "they answer best to one thing a warm hand moving slowly at about three cm a second",
+   "medium.en": "they answer best to one thing a warm hand moving slowly at about three centimetres a second"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4",
+  "text": "Nobody teaches us that speed. Ask a mother to stroke her baby's arm, and that's the speed she picks.",
+  "dur": 5.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.2,
+  "heard": {
+   "large-v3": "nobody teaches us that speed ask a mother to stroke her baby's arm and that's the speed she picks",
+   "medium.en": "nobody teaches us that speed ask a mother to stroke her baby's arm and that's the speed she picks"
+  },
+  "ok": true
+ },
+ {
+  "id": "d5",
+  "text": "And when it arrives, the whole body hears one word. Safe.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "and when it arrives the whole body hears one word safe",
+   "medium.en": "and when it arrives the whole body hears one word safe"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6",
+  "text": "When it stops arriving, there is no alarm. Your stomach tells you when it's empty. Your skin just goes quiet.",
+  "dur": 6.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "when it stops arriving there is no alarm your stomach tells you when it's empty your skin just goes quiet",
+   "medium.en": "when it stops arriving there is no alarm your stomach tells you when it's empty your skin just goes quiet"
+  },
+  "ok": true
+ },
+ {
+  "id": "d7",
+  "text": "Day one hundred and forty. He sleeps with a pillow against his back. He doesn't ask himself why.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "day one hundred and forty he sleeps with a pillow against his back he doesn't ask himself why",
+   "medium.en": "day one hundred and forty he sleeps with a pillow against his back he doesn't ask himself why"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8",
+  "text": "He stands in the shower until the water runs cold.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "he stands in the shower until the water runs cold",
+   "medium.en": "he stands in the shower until the water runs cold"
+  },
+  "ok": true
+ },
+ {
+  "id": "e0",
+  "text": "Day two hundred and three is Christmas. It snows, and it snows, and his flight is cancelled.",
+  "dur": 6.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.63,
+  "heard": {
+   "large-v3": "day two hundred and three is christmas it snows and it snows and his flight is cancelled",
+   "medium.en": "day two hundred and three is christmas it snows and it snows and his flight is cancelled"
+  },
+  "ok": true
+ },
+ {
+  "id": "e1",
+  "text": "We'll do it on video, honey. It'll be just the same.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "we'll do it on video honey it'll be just the same",
+   "medium.en": "we'll do it on video honey it'll be just the same"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "When nobody's talking, he puts his hand flat on the screen. He feels stupid. He takes it away.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.38,
+  "heard": {
+   "large-v3": "when nobody's talking he puts his hand flat on the screen he feels stupid he takes it away",
+   "medium.en": "when nobody's talking he puts his hand flat on the screen he feels stupid he takes it away"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3",
+  "text": "A thousand miles away, his mom puts her hand on hers. He's already gone to get a drink. He never sees it.",
+  "dur": 6.8,
+  "both_missed": [
+   "mom"
+  ],
+  "extra_both": [
+   "mum"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 3.24,
+  "heard": {
+   "large-v3": "a thousand miles away his mum puts her hand on hers he's already gone to get a drink he never sees it",
+   "medium.en": "a thousand miles away his mum puts her hand on hers he's already gone to get a drink he never sees it"
+  },
+  "ok": false
+ },
+ {
+  "id": "e4",
+  "text": "Day two hundred and sixty. Dan goes for a haircut. He had one nine days ago.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "day two hundred and sixty dan goes for a haircut he had one nine days ago",
+   "medium.en": "day two hundred and sixty dan goes for a haircut he had one nine days ago"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5",
+  "text": "My friend. There's nothing left to cut.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "my friend there's nothing left to cut",
+   "medium.en": "my friend there's nothing left to cut"
+  },
+  "ok": true
+ },
+ {
+  "id": "e6",
+  "text": "Just the wash, then.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": true,
+  "wps": 0.72,
+  "heard": {
+   "large-v3": "just the wash then",
+   "medium.en": "just the wash then"
+  },
+  "ok": false
+ },
+ {
+  "id": "e7",
+  "text": "Warm water. Two hands. Nine seconds.",
+  "dur": 3.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 1.76,
+  "heard": {
+   "large-v3": "warm water two hands nine seconds",
+   "medium.en": "warm water two hands nine seconds"
+  },
+  "ok": true
+ },
+ {
+  "id": "e8",
+  "text": "He doesn't let himself count it. He paid for it, he thinks. So the number goes on.",
+  "dur": 4.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.45,
+  "heard": {
+   "large-v3": "he doesn't let himself count it he paid for it he thinks so the number goes on",
+   "medium.en": "he doesn't let himself count it he paid for it he thinks so the number goes on"
+  },
+  "ok": true
+ },
+ {
+  "id": "e9",
+  "text": "The tip is bigger than the bill.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.38,
+  "heard": {
+   "large-v3": "the tip is bigger than the bill",
+   "medium.en": "the tip is bigger than the bill"
+  },
+  "ok": true
+ },
+ {
+  "id": "f0",
+  "text": "Day three hundred and five. Sam calls.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "day three hundred and five sam calls",
+   "medium.en": "day three hundred and five sam calls"
+  },
+  "ok": true
+ },
+ {
+  "id": "f1",
+  "text": "How are you, man?",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [
+   "that",
+   "won"
+  ],
+  "low_both": [
+   "won"
+  ],
+  "closed": true,
+  "pause_max": 2.3,
+  "tail_cut": false,
+  "wps": 0.71,
+  "heard": {
+   "large-v3": "how are you man won that",
+   "medium.en": "how are you man won that"
+  },
+  "ok": false
+ },
+ {
+  "id": "f2",
+  "text": "Good! Busy. You?",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 1.07,
+  "heard": {
+   "large-v3": "good busy you",
+   "medium.en": "good busy you"
+  },
+  "ok": true
+ },
+ {
+  "id": "f3",
+  "text": "Good. Yeah. Busy.",
+  "dur": 2.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 1.25,
+  "heard": {
+   "large-v3": "good yeah busy",
+   "medium.en": "good yeah busy"
+  },
+  "ok": true
+ },
+ {
+  "id": "f4",
+  "text": "Two people who would give each other a kidney. And neither of them says it.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.4,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "two people who would give each other a kidney and neither of them says it",
+   "medium.en": "two people who would give each other a kidney and neither of them says it"
+  },
+  "ok": false
+ },
+ {
+  "id": "f5",
+  "text": "Dan isn't the only one counting. In twenty twenty-one, a British survey asked people about their last hug. For one adult in four, it was more than a year ago.",
+  "dur": 10.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.54,
+  "tail_cut": false,
+  "wps": 3.08,
+  "heard": {
+   "large-v3": "dan isn't the only one counting in twenty twenty one a british survey asked people about their last hug for one adult in four it was more than a year ago",
+   "medium.en": "dan isn't the only one counting in twenty twenty one a british survey asked people about their last hug for one adult in four it was more than a year ago"
+  },
+  "ok": false
+ },
+ {
+  "id": "f6",
+  "text": "One in four. They sit across from each other on the bus, with a bag on the seat next to them.",
+  "dur": 4.93,
+  "both_missed": [
+   "in"
+  ],
+  "extra_both": [
+   "and"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 4.26,
+  "heard": {
+   "large-v3": "one and four they sit across from each other on the bus with a bag on the seat next to them",
+   "medium.en": "one and four they sit across from each other on the bus with a bag on the seat next to them"
+  },
+  "ok": false
+ },
+ {
+  "id": "f7",
+  "text": "All of them polite. All of them waiting for somebody else to go first.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "all of them polite all of them waiting for somebody else to go first",
+   "medium.en": "all of them polite all of them waiting for somebody else to go first"
+  },
+  "ok": true
+ },
+ {
+  "id": "f8",
+  "text": "Day four hundred. Someone from the rectangle comes to visit. She opens her arms.",
+  "dur": 5.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 2.59,
+  "heard": {
+   "large-v3": "day four hundred someone from the rectangle comes to visit she opens her arms",
+   "medium.en": "day four hundred someone from the rectangle comes to visit she opens her arms"
+  },
+  "ok": true
+ },
+ {
+  "id": "f9",
+  "text": "And Dan, who has wanted this for more than a year, gives her his hand.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": false,
+  "wps": 3.69,
+  "heard": {
+   "large-v3": "and dan who has wanted this for more than a year gives her his hand",
+   "medium.en": "and dan who has wanted this for more than a year gives her his hand"
+  },
+  "ok": true
+ },
+ {
+  "id": "g0",
+  "text": "Which brings us to the last train.",
+  "dur": 2.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "which brings us to the last train",
+   "medium.en": "which brings us to the last train"
+  },
+  "ok": true
+ },
+ {
+  "id": "g1",
+  "text": "She gets on at Mill Road. Seventy, maybe more. One button in the wrong hole. A bag of oranges.",
+  "dur": 6.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "she gets on at mill road seventy maybe more one button in the wrong hole a bag of oranges",
+   "medium.en": "she gets on at mill road seventy maybe more one button in the wrong hole a bag of oranges"
+  },
+  "ok": true
+ },
+ {
+  "id": "g10",
+  "text": "At the end of the line, all the lights come on.",
+  "dur": 2.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.16,
+  "tail_cut": false,
+  "wps": 4.45,
+  "heard": {
+   "large-v3": "at the end of the line all the lights come on",
+   "medium.en": "at the end of the line all the lights come on"
+  },
+  "ok": true
+ },
+ {
+  "id": "g11",
+  "text": "Oh! Oh, I'm so sorry. Oh, you poor boy. Where are we?",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.25,
+  "heard": {
+   "large-v3": "oh oh i'm so sorry oh you poor boy where are we",
+   "medium.en": "oh oh i'm so sorry oh you poor boy where are we"
+  },
+  "ok": true
+ },
+ {
+  "id": "g12",
+  "text": "End of the line.",
+  "dur": 2.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.47,
+  "heard": {
+   "large-v3": "end of the line",
+   "medium.en": "end of the line"
+  },
+  "ok": true
+ },
+ {
+  "id": "g13",
+  "text": "And where did you want to get off?",
+  "dur": 7.13,
+  "both_missed": [],
+  "extra_both": [
+   "by",
+   "dove",
+   "faction",
+   "re"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 1.12,
+  "heard": {
+   "large-v3": "and where did you want to get off re faction by m e dove",
+   "medium.en": "and where did you want to get off re faction by almee dove"
+  },
+  "ok": false
+ },
+ {
+  "id": "g14",
+  "text": "He opens his mouth, and nothing comes out. So she looks at him. Properly.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "he opens his mouth and nothing comes out so she looks at him properly",
+   "medium.en": "he opens his mouth and nothing comes out so she looks at him properly"
+  },
+  "ok": true
+ },
+ {
+  "id": "g15",
+  "text": "My husband's been gone four years. You're the first shoulder.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.11,
+  "heard": {
+   "large-v3": "my husband's been gone four years you're the first shoulder",
+   "medium.en": "my husband's been gone four years you're the first shoulder"
+  },
+  "ok": true
+ },
+ {
+  "id": "g16",
+  "text": "So that's two of them. Counting.",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.64,
+  "heard": {
+   "large-v3": "so that's two of them counting",
+   "medium.en": "so that's two of them counting"
+  },
+  "ok": true
+ },
+ {
+  "id": "g2",
+  "text": "Is anyone sitting here, dear?",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [
+   "che"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 1.42,
+  "heard": {
+   "large-v3": "is anyone sitting here dear dust che",
+   "medium.en": "is anyone sitting here dear dus che"
+  },
+  "ok": false
+ },
+ {
+  "id": "g3",
+  "text": "He moves his bag.",
+  "dur": 1.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.72,
+  "heard": {
+   "large-v3": "he moves his bag",
+   "medium.en": "he moves his bag"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "Two stops later, her head tips over. It lands on his shoulder, and it weighs almost nothing.",
+  "dur": 5.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.87,
+  "heard": {
+   "large-v3": "two stops later her head tips over it lands on his shoulder and it weighs almost nothing",
+   "medium.en": "two stops later her head tips over it lands on his shoulder and it weighs almost nothing"
+  },
+  "ok": true
+ },
+ {
+  "id": "g5",
+  "text": "He could cough. He could lean away. That's what people do.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "he could cough he could lean away that's what people do",
+   "medium.en": "he could cough he could lean away that's what people do"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6",
+  "text": "Then the warmth comes through the coat. Slowly. Like somebody turning the lights on, one by one, in a house that's been empty for a year.",
+  "dur": 7.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.0,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "then the warmth comes through the coat slowly like somebody turning the lights on one by one in a house that's been empty for a year",
+   "medium.en": "then the warmth comes through the coat slowly like somebody turning the lights on one by one in a house that's been empty for a year"
+  },
+  "ok": false
+ },
+ {
+  "id": "g7",
+  "text": "And Dan, who hasn't cried since he was eleven, looks very hard at an advert for car insurance.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "and dan who hasn't cried since he was eleven looks very hard at an advert for car insurance",
+   "medium.en": "and dan who hasn't cried since he was eleven looks very hard at an advert for car insurance"
+  },
+  "ok": true
+ },
+ {
+  "id": "g8",
+  "text": "His stop comes. The doors open. The doors wait. The doors close.",
+  "dur": 4.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 2.81,
+  "heard": {
+   "large-v3": "his stop comes the doors open the doors wait the doors close",
+   "medium.en": "his stop comes the doors open the doors wait the doors close"
+  },
+  "ok": true
+ },
+ {
+  "id": "g9",
+  "text": "Then the next one. And the next one.",
+  "dur": 2.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "then the next one and the next one",
+   "medium.en": "then the next one and the next one"
+  },
+  "ok": true
+ },
+ {
+  "id": "h0",
+  "text": "There's no train back. They wait for the night bus, and they share an orange.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.69,
+  "heard": {
+   "large-v3": "there's no train back they wait for the night bus and they share an orange",
+   "medium.en": "there's no train back they wait for the night bus and they share an orange"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1",
+  "text": "He walks her to her gate. And there, he does the bravest thing he has done all year.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 4.03,
+  "heard": {
+   "large-v3": "he walks her to her gate and there he does the bravest thing he has done all year",
+   "medium.en": "he walks her to her gate and there he does the bravest thing he has done all year"
+  },
+  "ok": true
+ },
+ {
+  "id": "h10",
+  "text": "Then he hugs Sam. Both arms. Much too long.",
+  "dur": 3.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 2.41,
+  "heard": {
+   "large-v3": "then he hugs sam both arms much too long",
+   "medium.en": "then he hugs sam both arms much too long"
+  },
+  "ok": true
+ },
+ {
+  "id": "h11",
+  "text": "Okay. Okay, buddy. You can...",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 1.29,
+  "heard": {
+   "large-v3": "okay okay buddy you can",
+   "medium.en": "okay okay buddy you can"
+  },
+  "ok": true
+ },
+ {
+  "id": "h12",
+  "text": "And then Sam stops laughing, and holds on.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "and then sam stops laughing and holds on",
+   "medium.en": "and then sam stops laughing and holds on"
+  },
+  "ok": true
+ },
+ {
+  "id": "h13",
+  "text": "Somebody near you is counting too. They won't tell you. They'll say, good, busy.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.66,
+  "heard": {
+   "large-v3": "somebody near you is counting too they won't tell you they'll say good busy",
+   "medium.en": "somebody near you is counting too they won't tell you they'll say good busy"
+  },
+  "ok": true
+ },
+ {
+  "id": "h14",
+  "text": "You don't need the right words. It was never about words.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "you don't need the right words it was never about words",
+   "medium.en": "you don't need the right words it was never about words"
+  },
+  "ok": true
+ },
+ {
+  "id": "h15",
+  "text": "Just go first.",
+  "dur": 1.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.88,
+  "heard": {
+   "large-v3": "just go first",
+   "medium.en": "just go first"
+  },
+  "ok": true
+ },
+ {
+  "id": "h2",
+  "text": "Would it be okay if... could I have a hug?",
+  "dur": 3.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "would it be okay if could i have a hug",
+   "medium.en": "would it be okay if could i have a hug"
+  },
+  "ok": true
+ },
+ {
+  "id": "h3",
+  "text": "I thought you'd never ask.",
+  "dur": 1.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.99,
+  "heard": {
+   "large-v3": "i thought you'd never ask",
+   "medium.en": "i thought you'd never ask"
+  },
+  "ok": true
+ },
+ {
+  "id": "h4",
+  "text": "Nobody lets go first.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.93,
+  "heard": {
+   "large-v3": "nobody lets go first",
+   "medium.en": "nobody lets go first"
+  },
+  "ok": true
+ },
+ {
+  "id": "h5",
+  "text": "And somewhere, a number that nobody else could see goes back to zero.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "and somewhere a number that nobody else could see goes back to zero",
+   "medium.en": "and somewhere a number that nobody else could see goes back to zero"
+  },
+  "ok": true
+ },
+ {
+  "id": "h6",
+  "text": "On Friday he flies home. He doesn't tell anyone. He just knocks.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 2.91,
+  "heard": {
+   "large-v3": "on friday he flies home he doesn't tell anyone he just knocks",
+   "medium.en": "on friday he flies home he doesn't tell anyone he just knocks"
+  },
+  "ok": true
+ },
+ {
+  "id": "h7",
+  "text": "Dan? What is it? What's wrong?",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.14,
+  "heard": {
+   "large-v3": "dan what is it what's wrong",
+   "medium.en": "dan what is it what's wrong"
+  },
+  "ok": true
+ },
+ {
+  "id": "h8",
+  "text": "Nothing. Nothing's wrong, Mom.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.0,
+  "tail_cut": false,
+  "wps": 1.43,
+  "heard": {
+   "large-v3": "nothing nothing's wrong mom",
+   "medium.en": "nothing nothing's wrong mom"
+  },
+  "ok": false
+ },
+ {
+  "id": "h9",
+  "text": "This time, he doesn't let go first.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.77,
+  "heard": {
+   "large-v3": "this time he doesn't let go first",
+   "medium.en": "this time he doesn't let go first"
+  },
+  "ok": true
+ }
+]
