@@ -25,13 +25,7 @@ IDS = [l["id"] for l in LINES]
 # ------------------------------------------------------------------ pacing (gap AFTER the line, seconds)
 GAP = 0.8
 SECTION_GAP = 2.0
-GAPS = {
-    "a1": 1.0, "a3": 1.0, "a4": 1.0, "a5": 1.2, "a7": 1.4, "b3b": 0.9, "b6": 1.0, "b8": 1.2, "b9b": 1.2, "b10": 1.0, "b11": 1.0,
-    "c3": 0.9, "c4": 1.0, "c6": 1.2, "c6b": 1.0, "c6c": 1.2, "c7": 1.4, "c8": 1.0, "d2": 1.1, "d4b": 1.1, "d8": 1.6, "d9": 1.2, "d10": 1.0,
-    "e1": 1.1, "e2": 1.2, "e5": 1.2, "e6b": 1.1, "e7": 1.2, "e8": 1.4, "e9": 1.0, "f3": 2.0, "f4": 1.6, "f5": 1.6, "f6": 1.2, "f8": 1.4, "f10": 1.6,
-    "g1b": 1.0, "g2": 1.4, "g3": 2.0, "g3b": 1.4, "g5": 1.4, "g6": 1.4, "g7": 1.3, "g8": 1.8, "g9": 1.4, "h3b": 1.2, "h5": 1.2, "h6": 2.0,
-    "i1": 1.1, "i2": 1.3, "i3": 1.6, "i4": 1.6, "i5": 1.4, "i6b": 1.3, "i7": 1.4, "i8": 1.8, "i9": 1.8, "i10": 1.3, "i11": 1.3, "i12": 1.8, "i13": 1.6,
-}
+GAPS = {'a0': 1.0, 'a1': 1.1, 'a2': 1.2, 'a3': 1.6, 'a4': 1.6, 'a5': 1.2, 'b2': 1.2, 'b3': 1.8, 'b5': 1.3, 'b7': 1.0, 'c0': 1.1, 'c1': 1.0, 'c2': 1.0, 'c3': 1.4, 'c5': 1.1, 'c6': 1.3, 'c7': 1.5, 'c8': 1.2, 'd0': 1.1, 'd2': 1.0, 'd4': 1.1, 'd5': 2.0, 'd6': 1.6, 'd7': 1.3, 'e1': 1.4, 'e2': 1.6, 'e3': 2.2, 'e5': 1.1, 'e6': 1.6, 'e7': 1.8, 'e8': 1.4, 'f3': 1.6, 'f4': 1.6, 'f5': 1.3, 'f7': 1.6, 'g0': 1.2, 'g2': 1.0, 'g3': 1.3, 'g4': 1.6, 'g5': 1.3, 'g6': 1.8, 'g7': 1.8, 'g8': 1.4, 'g9': 1.6, 'g10': 1.2, 'g12': 1.1, 'g13': 1.6, 'g14': 1.8, 'g15': 2.0, 'h0': 1.2, 'h1': 1.5, 'h2': 1.8, 'h3': 1.6, 'h4': 2.2, 'h5': 2.0, 'h6': 1.6, 'h7': 1.0, 'h8': 1.5, 'h9': 2.0, 'h10': 1.4, 'h11': 1.6, 'h12': 2.0, 'h13': 1.2, 'h14': 1.6, 'h15': 1.6}
 LEAD_IN = 1.6     # music alone before the first word
 TAIL = 14.0       # end screen (subscribe + next video)
 
@@ -40,17 +34,16 @@ TAIL = 14.0       # end screen (subscribe + next video)
 # Each moment = (first line, last line, layers {name: level}); fades in ~3 s, fades out ~4.5 s,
 # ends exactly with its last line. Moments never overlap (checked below). Everything else: voice only.
 MOMENTS = [
-    ("a0", "a3", dict(pulse=.35, hum=.25)),      # one kick away
-    ("b7", "b8", dict(warm=.4)),                 # the jar and the blue door
-    ("c5", "c7", dict(warm=.35)),                # the first dance, the photo
-    ("f0", "f2", dict(pulse=.4)),                # one, two, three, four, five, six
-    ("f6", "f7b", dict(warm=.45)),               # it's enough for all of it
-    ("g4", "g6", dict(hum=.35)),                 # sunrise, the jar
-    ("h4", "h6", dict(warm=.35)),                # I needed you in the room
-    ("i8", "i12", dict(warm=.45)),               # you almost had it; the photo
+    ("a0", "a3", dict(hum=.3, warm=.2)),         # the shoulder, before we know
+    ("b0", "b3", dict(warm=.35)),                # day zero, he lets go first
+    ("d3", "d5", dict(warm=.42)),                # the slow nerves
+    ("e2", "e3", dict(hum=.35)),                 # the two hands on the screen
+    ("g4", "g7", dict(warm=.5)),                 # the lights coming on
+    ("h3", "h5", dict(warm=.5)),                 # nobody lets go first
+    ("h9", "h12", dict(warm=.45)),               # mom, Sam
 ]
-BOOMS = ["f4", "g3", "g9"]                       # it goes in; zero; he hears it
-WHOOSH = ["b0", "c0", "d0", "e0", "f0", "g0", "h0", "i0"]   # a soft air move under each chapter stamp
+BOOMS = ["a4", "b3", "g15"]
+WHOOSH = ["b0", "c0", "d0", "e0", "f0", "g0", "h0"]
 LAYERS = ("hum", "pulse", "warm")
 FADE_IN, FADE_OUT = 3.0, 4.5
 PULSE_BPM = 64

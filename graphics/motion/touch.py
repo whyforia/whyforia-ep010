@@ -51,9 +51,9 @@ def train(c,t,speed=1.,lit=1.,cold=True,stop=None,seat=True,ad=True):
         rrect(c,150,500,1620,260,40); fillstroke(c,hexc("2F6E86"),8); [line(c,150+i*270,512,150+i*270,752,hexc("1F4E60"),6) for i in range(1,6)]; rrect(c,130,730,1660,110,30); fillstroke(c,hexc("3A86A2"),8); c.rectangle(170,840,1580,60); rgba(c,hexc("27323F")); c.fill(); line(c,170,900,1750,900,INK,6)
 def pole(c,x): line(c,x,0,x,980,INK,30); line(c,x,0,x,980,hexc("F2C94C"),18)
 def jig(t,sp=1.): return 3*math.sin(t*9)*sp,2*math.sin(t*13)*sp
-def ruthlean(c,t,k=1.,x=790,y=745,s=.66,mood="sleep",dan="danj",dm="flat",dl=(0,0),bag=True,talk=False,dk={}):
-    dx,dy=jig(t,.6); seated(c,dan,x+215,y+dy,s,mood=dm,look=dl,t=t,talk=talk,**dk)
-    tilt("ruth",88*k,46*k+2*math.sin(t*1.6),.42*k); seated(c,"ruth",x,y+dy,s,mood=mood if k>.3 else "flat",look=(0,.2),t=t); untilt()
+def ruthlean(c,t,k=1.,x=790,y=745,s=.66,mood="sleep",dan="danj",dm="flat",dl=(0,0),bag=True,talk=False,dk={},gap=236):
+    dx,dy=jig(t,.6); g=gap*s/.66; seated(c,dan,x+g,y+dy,s,mood=dm,look=dl,t=t,talk=talk,**dk)
+    tilt("ruth",96*k,70*k+2*math.sin(t*1.6),.44*k); seated(c,"ruth",x,y+dy,s,mood=mood if k>.3 else "flat",look=(0,.2),t=t); untilt()
     if bag: oranges(c,x-10,y+20+dy,.72)
 def oranges(c,x,y,s=1.,n=5):
     c.save(); c.translate(x,y); c.scale(s,s)
