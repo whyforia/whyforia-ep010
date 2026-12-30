@@ -402,3 +402,18 @@ def _(c,t,d):
     rrect(c,620,330,680,900,120); fillstroke(c,hexc("3B5F86"),14); rrect(c,700,250,520,260,90); fillstroke(c,hexc("4F78A6"),12); person(c,"dan",960,1560,1.10,mood="worried",look=(.1,.3),t=t,talk=True)
 @shot("h8b",1)
 def _(c,t,d): wall(c,hexc("F0C79A"),hexc("ECBE8C")); floor(c,hexc("A9744A")); frontdoor(c,t,x=640,op=1,code=False,col=CORAL); person(c,"dan",640,960,.70,mood="cry",look=(.5,0),t=t); person(c,"momh",1180,1010,.80,mood="worried",look=(-.6,-.05),t=t)
+
+@shot("a0",1)
+def _(c,t,d): grad(c,hexc("1F6F78"),hexc("123F50"),0,H); [ (rrect(c,(i*760-t*900)%3040-600,120,300,420,40),rgba(c,hexc("FFE1A0"),.16),c.fill()) for i in range(4)]; person(c,"danj",960,1500+5*math.sin(t*9),1.25,mood="oh" if t<d*.35 else "flat",look=(-.75+.2*math.sin(t*2),.15),t=t)
+@shot("a6",1)
+def _(c,t,d):
+    grad(c,hexc("2A3358"),hexc("131A38"),0,H); u=clamp(t/d); top=420+200*u; glowc(c,960,top-60,760,AMB2,.42-.16*u); c.rectangle(0,900,W,180); rgba(c,hexc("6A4A34")); c.fill(); line(c,0,900,W,900,INK,8)
+    ellipse(c,960,902,250,40,hexc("C9D1E0"),INK,12); rrect(c,860,top,200,900-top,34); fillstroke(c,hexc("F6F1E4"),13); [ (rrect(c,872+q*60,top+8,30,70+q*34+70*u,15),rgba(c,hexc("DCD2BC")),c.fill()) for q in range(3)]
+    line(c,960,top,960,top-38,INK,10); w=math.sin(t*7)*7; z=1.35-.5*u
+    for r_,col in((1,hexc("FF9F2E")),(.55,hexc("FFF0B8"))): c.new_path(); y0=top-24; c.move_to(960,y0); c.curve_to(960-60*z*r_,y0-30*z*r_,960-30*z*r_,y0-90*z*r_,960+w,y0-150*z*r_); c.curve_to(960+30*z*r_,y0-90*z*r_,960+60*z*r_,y0-30*z*r_,960,y0); c.close_path(); fillstroke(c,col,10) if r_==1 else (rgba(c,col),c.fill())
+@shot("g11",1)
+def _(c,t,d): grad(c,hexc("8796AC"),hexc("66768F"),0,H); rrect(c,1060,130,760,560,60); fillstroke(c,hexc("0E1430"),16); c.save(); rrect(c,1072,142,736,536,50); c.clip(); line(c,1160,690,1160,330,INK,16); rrect(c,1130,240,560,170,16); fillstroke(c,hexc("F2C94C"),10); T(c,"DEPOT",1410,360,120,INK,face="Bebas Neue",bold=False); glowc(c,1410,300,420,WARM,.3); c.restore(); person(c,"ruth",620,1440,1.15,mood="worried",look=(.75,-.1),t=t,talk=t<d*.8)
+@shot("h2",1)
+def _(c,t,d): grad(c,hexc("33406E"),hexc("1A2346"),0,H); glowc(c,960,520,700,AMB2,.35); u=ease_in_out(clamp(t/(d*.7))); [ (c.save(),c.translate(960+q*(470-60*u),930-40*u+4*math.sin(t*8+q)),c.scale(-q,1),openhand(c,0,0,1.45,SKIN["danj"],-.18,sleeve=hexc("39465F")),c.restore()) for q in(-1,1)]
+@shot("h5",1)
+def _(c,t,d): grad(c,hexc("F2A66B"),hexc("FFE1A8"),0,H); glowc(c,960,900,900,WHITE,.5); skyline(c,t,860,seed=9,col=hexc("8E6F8E"),lit=0); c.rectangle(0,860,W,220); rgba(c,hexc("6E5A78")); c.fill(); line(c,0,860,W,860,INK,8); walker(c,"danj",t,d,640,1180,1030,.70,mood="smile",look=(.3,-.05))
