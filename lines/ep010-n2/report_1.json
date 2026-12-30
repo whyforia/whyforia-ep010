@@ -1,0 +1,33 @@
+[
+  {
+    "id": "d8b",
+    "text": "Day one hundred and seventy. Outside a shop, a big brown dog leans its whole weight on his leg.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 52,
+        "ok": false,
+        "dur_s": 6.53,
+        "words_heard": 0.789,
+        "heard": "day 170 outside a shop a big brown dog leans its whole weight on his leg",
+        "gen_s": 4.7
+      },
+      {
+        "seed": 152,
+        "ok": false,
+        "dur_s": 6.13,
+        "words_heard": 0.789,
+        "heard": "Day 170. Outside a shop, a big brown dog leans its whole weight on his leg.",
+        "gen_s": 4.4
+      },
+      {
+        "seed": 252,
+        "ok": false,
+        "dur_s": 6.2,
+        "words_heard": 0.789,
+        "heard": "Day 170. Outside a shop, a big brown dog leans its whole weight on his leg.",
+        "gen_s": 4.5
+      }
+    ]
+  }
+]
