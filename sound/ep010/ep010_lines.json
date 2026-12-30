@@ -125,6 +125,10 @@
   "text": "A hand giving him his change. A shoulder in a crowd. Somebody saying sorry, with a palm on his arm."
  },
  {
+  "id": "c7b",
+  "text": "Small things. He had never once thought of them as being touched."
+ },
+ {
   "id": "c8",
   "text": "Day sixty. He's cold. He turns up the heating."
  },
@@ -167,6 +171,14 @@
  {
   "id": "d8",
   "text": "He stands in the shower until the water runs cold."
+ },
+ {
+  "id": "d8b",
+  "text": "Day one hundred and seventy. Outside a shop, a big brown dog leans its whole weight on his leg."
+ },
+ {
+  "id": "d8c",
+  "text": "He misses two buses for that dog."
  },
  {
   "id": "e0",
@@ -285,6 +297,10 @@
   "text": "All of them polite. All of them waiting for somebody else to go first."
  },
  {
+  "id": "f7b",
+  "text": "And there's no way to say it out loud. Try it. Try saying it at work."
+ },
+ {
   "id": "f8",
   "text": "Day four hundred. Someone from the rectangle comes to visit. She opens her arms."
  },
@@ -396,12 +412,24 @@
   "who": "RUTH"
  },
  {
+  "id": "g15b",
+  "text": "She says it the way people talk about the weather."
+ },
+ {
   "id": "g16",
   "text": "So that's two of them. Counting."
  },
  {
   "id": "h0",
   "text": "There's no train back. They wait for the night bus, and they share an orange."
+ },
+ {
+  "id": "h0b",
+  "text": "She tells him about Peter, who snored, and who always had the coldest feet in the bed."
+ },
+ {
+  "id": "h0c",
+  "text": "She'd give anything for those cold feet."
  },
  {
   "id": "h1",
@@ -463,6 +491,10 @@
    "delivery.conversational": 1.0
   },
   "who": "DAN"
+ },
+ {
+  "id": "h8b",
+  "text": "He had a speech ready. He practised it on the plane. He can't find a single word of it."
  },
  {
   "id": "h9",

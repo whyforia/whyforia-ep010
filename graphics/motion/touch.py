@@ -152,3 +152,18 @@ def hugtear(c,ka,x,y,s,t): tears_(c,x-109*s+56*s,y+(-P.CAST[ka]["h"]+135+34)*s,s
 def tears_(c,x,y,s,t):
     for q in(-1,): u=(t*.42+(.4 if q<0 else 0))%1; ellipse(c,x+q*46*s,y+(20+80*u)*s,8*s,12*s,hexc("9FD8FF"),INK,4)
 def heartb(c,x,y,s,t): z=1+.08*abs(math.sin(t*4)); heart(c,x,y,s*z,CORAL)
+def bigdog(c,x,y,s,t,lean=0.,happy=True):
+    """Câine mare, șezând, din profil spre dreapta, cu botul ridicat; x,y = laba din față, pe sol. lean = cât se sprijină."""
+    A,B,D=hexc("A9693A"),hexc("8A5230"),hexc("E6C39A"); c.save(); c.translate(x,y); c.scale(s,s)
+    w=.5+.5*math.sin(t*11); c.new_path(); c.move_to(-262,-34); c.curve_to(-340,-40,-400,-70-50*w,-420,-120-70*w); outline(c,54); c.stroke_preserve(); c.set_source_rgb(*B[:3]) if not isinstance(B,str) else None; c.set_line_width(34); c.stroke()
+    c.rotate(lean*.05)
+    c.new_path(); c.move_to(-280,0); c.curve_to(-330,-120,-240,-230,-150,-300); c.curve_to(-110,-370,0,-380,30,-300); c.curve_to(50,-200,36,-90,30,0); c.close_path(); fillstroke(c,A,12)
+    c.new_path(); c.move_to(24,-270); c.curve_to(44,-190,30,-120,-6,-90); c.curve_to(-30,-160,-20,-230,24,-270); c.close_path(); (c.set_source_rgb(230/255,195/255,154/255),c.fill())
+    ellipse(c,-190,-86,96,92,A,INK,12); rrect(c,-236,-34,150,34,17); fillstroke(c,A,11)
+    rrect(c,-30,-150,54,150,24); fillstroke(c,A,11); rrect(c,-34,-30,78,32,16); fillstroke(c,D,10)
+    c.save(); c.translate(0,-372); c.rotate(-.22+.03*math.sin(t*2)); circle(c,0,-20,92,A,INK,12)
+    rrect(c,46,-26,120,66,32); fillstroke(c,D,11); ellipse(c,160,-14,20,16,INK,None)
+    if happy: c.new_path(); c.arc(98,30,30,.15,math.pi-.15); outline(c,9); c.stroke(); ellipse(c,104,66+4*math.sin(t*12),16,26+4*math.sin(t*12),hexc("F27A8A"),INK,7)
+    c.new_path(); c.arc(38,-44,17,math.pi*1.08,math.pi*1.92); outline(c,10); c.stroke()
+    c.new_path(); c.move_to(-66,-86); c.curve_to(-130,-70,-132,40,-84,66); c.curve_to(-46,50,-34,-30,-30,-84); c.close_path(); fillstroke(c,B,11); c.restore()
+    c.save(); c.translate(6,-296); rrect(c,-74,-18,130,30,14); fillstroke(c,hexc("E0607E"),9); circle(c,34,22,17,hexc("F2C94C"),INK,7); c.restore(); c.restore()
