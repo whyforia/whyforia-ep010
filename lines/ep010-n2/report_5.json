@@ -1,0 +1,17 @@
+[
+  {
+    "id": "h0b",
+    "text": "She tells him about Peter, who snored, and who always had the coldest feet in the bed.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 52,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 1.0,
+        "heard": "She tells him about Peter, who's snored, and who always had the coldest feet in the bed.",
+        "gen_s": 5.2
+      }
+    ]
+  }
+]
