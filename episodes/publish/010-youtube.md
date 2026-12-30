@@ -4,6 +4,8 @@
 **411 DAYS | An Animated Short Film** (channel format, 25 Dec)
 Direct alternative, for an A/B title test: **She Fell Asleep on His Shoulder. He Missed His Stop on Purpose.**
 
+Situation title (30 Dec research, `whyforia-core/research/title-psychology.md`: titles that tell the whole situation did 27–106k on a 463-subscriber channel, labels did 1–3k): **Nobody Had Touched Him for 411 Days. Then a Stranger Fell Asleep on His Shoulder.**
+
 ## Thumbnail
 `thumbnails/ep010/A_dont_move.jpg` (recommended), `B_411.jpg`
 
