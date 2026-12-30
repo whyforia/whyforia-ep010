@@ -1,0 +1,17 @@
+[
+  {
+    "id": "g13",
+    "text": "And where did you want to get off?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 83,
+        "ok": true,
+        "dur_s": 5.4,
+        "words_heard": 1.0,
+        "heard": "And where did you want to get off?",
+        "gen_s": 3.1
+      }
+    ]
+  }
+]
