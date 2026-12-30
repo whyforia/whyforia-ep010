@@ -1,0 +1,199 @@
+[
+  {
+    "id": "b0",
+    "text": "Day zero is an airport. His mom hugs him, for a bit too long.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 0.929,
+        "heard": "Day zero is an airport. His mum hugs him for a bit too long.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "Nobody shakes hands in a rectangle. They wave.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "Nobody shakes hands in a rectangle.  They wave.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "A hand giving him his change. A shoulder in a crowd. Somebody saying sorry, with a palm on his arm.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 1.0,
+        "heard": "A hand giving him his change, a shoulder in a crowd, somebody saying sorry with a palm  on his arm.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "And when it arrives, the whole body hears one word. Safe.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "And when it arrives, the whole body hears one word.  Safe.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "Day two hundred and sixty. Dan goes for a haircut. He had one nine days ago.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.27,
+        "words_heard": 0.75,
+        "heard": "Day 260. Dan goes for a haircut. He had one nine days ago.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.27,
+        "words_heard": 0.75,
+        "heard": "Day 260. Dan goes for a haircut. He had one nine days ago.",
+        "gen_s": 4.1
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.75,
+        "heard": "Day 260. Dan goes for a haircut. He had one nine days ago.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "Good! Busy. You?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "Good. Busy. You.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "Good.  Busy.  You.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "g0",
+    "text": "Which brings us to the last train.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.2,
+        "words_heard": 1.0,
+        "heard": "which brings us to the last train.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "g8",
+    "text": "His stop comes. The doors open. The doors wait. The doors close.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.27,
+        "words_heard": 1.0,
+        "heard": "His stop comes, the doors open, the doors wait, the doors close.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "g16",
+    "text": "So that's two of them. Counting.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "So that's two of them counting",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "h7",
+    "text": "Dan? What is it? What's wrong?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "Dan, what is it? What's wrong?",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "h15",
+    "text": "Just go first.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "Just go first.  Thespofton.",
+        "gen_s": 2.5
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 1.6,
+        "words_heard": 1.0,
+        "heard": "Just go first.",
+        "gen_s": 2.2
+      }
+    ]
+  }
+]
