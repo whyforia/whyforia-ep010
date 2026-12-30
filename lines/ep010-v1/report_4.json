@@ -1,0 +1,215 @@
+[
+  {
+    "id": "a4",
+    "text": "Because this is the first time anyone has touched him in four hundred and eleven days.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 0.75,
+        "heard": "because this is the first time anyone has touched him in 411 days",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.0,
+        "words_heard": 0.75,
+        "heard": "Because this is the first time anyone has touched him in 411 days.",
+        "gen_s": 3.9
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.67,
+        "words_heard": 0.75,
+        "heard": "Because this is the first time anyone has touched him in 411 days.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "text": "See you at Christmas, big guy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "See you at Christmas big guy",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "The shop has machines instead of people. The bar has a code on the table. The gym has forty people in it, and eighty headphones.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.47,
+        "words_heard": 0.92,
+        "heard": "The shop has machines instead of people. The bar has a code on the table. The gym has 40 people in it and 80 headphones.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "text": "And then you have slow ones. They're almost useless. They can't tell you what touched you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.33,
+        "words_heard": 1.0,
+        "heard": "And then you have slow ones. They're almost useless. They can't tell you what touched you.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "We'll do it on video, honey. It'll be just the same.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "We'll do it on video, honey. It'll be just the same.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "e9",
+    "text": "The tip is bigger than the bill.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "The tip is bigger than the bill.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "All of them polite. All of them waiting for somebody else to go first.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "All of them polite. All of them waiting for somebody else to go first.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "He could cough. He could lean away. That's what people do.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "He could cough, he could lean away, that's what people do.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "g13",
+    "text": "And where did you want to get off?",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 7.13,
+        "words_heard": 1.0,
+        "heard": "And where did you want to get off?  Re-Baction by Almee Dov",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 7.07,
+        "words_heard": 1.0,
+        "heard": "And where did you want to get off?  Um...  I wager do you want to get off?",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 7.93,
+        "words_heard": 1.0,
+        "heard": "And where did you want to get off?  Laugh of, they pruted a, um...",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "text": "Nobody lets go first.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.07,
+        "words_heard": 0.75,
+        "heard": "Nobody let's go first.",
+        "gen_s": 2.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 1.87,
+        "words_heard": 0.75,
+        "heard": "Nobody let's go first.",
+        "gen_s": 2.3
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 1.8,
+        "words_heard": 0.75,
+        "heard": "Nobody let's go first.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "h12",
+    "text": "And then Sam stops laughing, and holds on.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "And then Sam stops laughing and holds on.",
+        "gen_s": 2.8
+      }
+    ]
+  }
+]
