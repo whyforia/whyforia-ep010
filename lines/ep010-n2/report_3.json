@@ -1,0 +1,17 @@
+[
+  {
+    "id": "f7b",
+    "text": "And there's no way to say it out loud. Try it. Try saying it at work.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 52,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "And there's no way to say it out loud.  Try it.  Try saying it at work.",
+        "gen_s": 3.8
+      }
+    ]
+  }
+]
