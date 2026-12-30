@@ -1,0 +1,503 @@
+[
+ {
+  "id": "a0",
+  "text": "It's the last train home, and Dan is trying not to breathe."
+ },
+ {
+  "id": "a1",
+  "text": "A woman he has never met has fallen asleep on his shoulder."
+ },
+ {
+  "id": "a2",
+  "text": "His stop was eleven minutes ago. He watched it go by."
+ },
+ {
+  "id": "a3",
+  "text": "His arm is numb. His phone is ringing. He will not move."
+ },
+ {
+  "id": "a4",
+  "text": "Because this is the first time anyone has touched him in four hundred and eleven days."
+ },
+ {
+  "id": "a5",
+  "text": "Nobody died. Nobody left him. He isn't sick, and he isn't strange. He just moved for a job."
+ },
+ {
+  "id": "a6",
+  "text": "This is how you lose something so slowly that you never hear it go."
+ },
+ {
+  "id": "b0",
+  "text": "Day zero is an airport. His mom hugs him, for a bit too long."
+ },
+ {
+  "id": "b1",
+  "text": "Eat something green. And call me.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 1.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "MOM"
+ },
+ {
+  "id": "b2",
+  "text": "Mom. People are looking.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "b3",
+  "text": "He lets go first. Remember that. He lets go first."
+ },
+ {
+  "id": "b4",
+  "text": "Sam gives him two slaps on the back. The official hug of men who have something to say, and won't."
+ },
+ {
+  "id": "b5",
+  "text": "See you at Christmas, big guy.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.5,
+   "delivery.conversational": 2.0,
+   "pitch.pitch": 0.5
+  },
+  "who": "SAM"
+ },
+ {
+  "id": "b6",
+  "text": "New city. New flat. The front door has a code, so nobody ever has to knock."
+ },
+ {
+  "id": "b7",
+  "text": "The job is good. The pay is good. The team is lovely. They all live inside a rectangle."
+ },
+ {
+  "id": "b8",
+  "text": "Nobody shakes hands in a rectangle. They wave."
+ },
+ {
+  "id": "c0",
+  "text": "Day thirty. Nothing is wrong."
+ },
+ {
+  "id": "c1",
+  "text": "His dinner comes to the door. There's a knock, and when he opens, there's only the bag."
+ },
+ {
+  "id": "c2",
+  "text": "Thank you!",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "c3",
+  "text": "He says it to an elevator."
+ },
+ {
+  "id": "c4",
+  "text": "The shop has machines instead of people. The bar has a code on the table. The gym has forty people in it, and eighty headphones."
+ },
+ {
+  "id": "c5",
+  "text": "Every one of these things saves him ninety seconds."
+ },
+ {
+  "id": "c6",
+  "text": "Nobody told him what the ninety seconds were made of."
+ },
+ {
+  "id": "c7",
+  "text": "A hand giving him his change. A shoulder in a crowd. Somebody saying sorry, with a palm on his arm."
+ },
+ {
+  "id": "c8",
+  "text": "Day sixty. He's cold. He turns up the heating."
+ },
+ {
+  "id": "c9",
+  "text": "It isn't that kind of cold."
+ },
+ {
+  "id": "d0",
+  "text": "There is something strange in your skin."
+ },
+ {
+  "id": "d1",
+  "text": "You have fast nerves. They tell you hot. They tell you sharp. They tell you now."
+ },
+ {
+  "id": "d2",
+  "text": "And then you have slow ones. They're almost useless. They can't tell you what touched you."
+ },
+ {
+  "id": "d3",
+  "text": "They answer best to one thing. A warm hand, moving slowly, at about three centimetres a second."
+ },
+ {
+  "id": "d4",
+  "text": "Nobody teaches us that speed. Ask a mother to stroke her baby's arm, and that's the speed she picks."
+ },
+ {
+  "id": "d5",
+  "text": "And when it arrives, the whole body hears one word. Safe."
+ },
+ {
+  "id": "d6",
+  "text": "When it stops arriving, there is no alarm. Your stomach tells you when it's empty. Your skin just goes quiet."
+ },
+ {
+  "id": "d7",
+  "text": "Day one hundred and forty. He sleeps with a pillow against his back. He doesn't ask himself why."
+ },
+ {
+  "id": "d8",
+  "text": "He stands in the shower until the water runs cold."
+ },
+ {
+  "id": "e0",
+  "text": "Day two hundred and three is Christmas. It snows, and it snows, and his flight is cancelled."
+ },
+ {
+  "id": "e1",
+  "text": "We'll do it on video, honey. It'll be just the same.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 1.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "MOM"
+ },
+ {
+  "id": "e2",
+  "text": "When nobody's talking, he puts his hand flat on the screen. He feels stupid. He takes it away."
+ },
+ {
+  "id": "e3",
+  "text": "A thousand miles away, his mom puts her hand on hers. He's already gone to get a drink. He never sees it."
+ },
+ {
+  "id": "e4",
+  "text": "Day two hundred and sixty. Dan goes for a haircut. He had one nine days ago."
+ },
+ {
+  "id": "e5",
+  "text": "My friend. There's nothing left to cut.",
+  "base": "Cillian_en-Irish_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 1.5,
+   "delivery.conversational": 2.0
+  },
+  "who": "BARBER"
+ },
+ {
+  "id": "e6",
+  "text": "Just the wash, then.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "e7",
+  "text": "Warm water. Two hands. Nine seconds."
+ },
+ {
+  "id": "e8",
+  "text": "He doesn't let himself count it. He paid for it, he thinks. So the number goes on."
+ },
+ {
+  "id": "e9",
+  "text": "The tip is bigger than the bill."
+ },
+ {
+  "id": "f0",
+  "text": "Day three hundred and five. Sam calls."
+ },
+ {
+  "id": "f1",
+  "text": "How are you, man?",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.5,
+   "delivery.conversational": 2.0,
+   "pitch.pitch": 0.5
+  },
+  "who": "SAM"
+ },
+ {
+  "id": "f2",
+  "text": "Good! Busy. You?",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "f3",
+  "text": "Good. Yeah. Busy.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.5,
+   "delivery.conversational": 2.0,
+   "pitch.pitch": 0.5
+  },
+  "who": "SAM"
+ },
+ {
+  "id": "f4",
+  "text": "Two people who would give each other a kidney. And neither of them says it."
+ },
+ {
+  "id": "f5",
+  "text": "Dan isn't the only one counting. In twenty twenty-one, a British survey asked people about their last hug. For one adult in four, it was more than a year ago."
+ },
+ {
+  "id": "f6",
+  "text": "One in four. They sit across from each other on the bus, with a bag on the seat next to them."
+ },
+ {
+  "id": "f7",
+  "text": "All of them polite. All of them waiting for somebody else to go first."
+ },
+ {
+  "id": "f8",
+  "text": "Day four hundred. Someone from the rectangle comes to visit. She opens her arms."
+ },
+ {
+  "id": "f9",
+  "text": "And Dan, who has wanted this for more than a year, gives her his hand."
+ },
+ {
+  "id": "g0",
+  "text": "Which brings us to the last train."
+ },
+ {
+  "id": "g1",
+  "text": "She gets on at Mill Road. Seventy, maybe more. One button in the wrong hole. A bag of oranges."
+ },
+ {
+  "id": "g2",
+  "text": "Is anyone sitting here, dear?",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 3.0,
+   "delivery.conversational": 1.5,
+   "delivery.tempo": -0.3
+  },
+  "who": "RUTH"
+ },
+ {
+  "id": "g3",
+  "text": "He moves his bag."
+ },
+ {
+  "id": "g4",
+  "text": "Two stops later, her head tips over. It lands on his shoulder, and it weighs almost nothing."
+ },
+ {
+  "id": "g5",
+  "text": "He could cough. He could lean away. That's what people do."
+ },
+ {
+  "id": "g6",
+  "text": "Then the warmth comes through the coat. Slowly. Like somebody turning the lights on, one by one, in a house that's been empty for a year."
+ },
+ {
+  "id": "g7",
+  "text": "And Dan, who hasn't cried since he was eleven, looks very hard at an advert for car insurance."
+ },
+ {
+  "id": "g8",
+  "text": "His stop comes. The doors open. The doors wait. The doors close."
+ },
+ {
+  "id": "g9",
+  "text": "Then the next one. And the next one."
+ },
+ {
+  "id": "g10",
+  "text": "At the end of the line, all the lights come on."
+ },
+ {
+  "id": "g11",
+  "text": "Oh! Oh, I'm so sorry. Oh, you poor boy. Where are we?",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 3.0,
+   "delivery.conversational": 1.5,
+   "delivery.tempo": -0.3
+  },
+  "who": "RUTH"
+ },
+ {
+  "id": "g12",
+  "text": "End of the line.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "g13",
+  "text": "And where did you want to get off?",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 3.0,
+   "delivery.conversational": 1.5,
+   "delivery.tempo": -0.3
+  },
+  "who": "RUTH"
+ },
+ {
+  "id": "g14",
+  "text": "He opens his mouth, and nothing comes out. So she looks at him. Properly."
+ },
+ {
+  "id": "g15",
+  "text": "My husband's been gone four years. You're the first shoulder.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 3.0,
+   "delivery.conversational": 1.5,
+   "delivery.tempo": -0.3
+  },
+  "who": "RUTH"
+ },
+ {
+  "id": "g16",
+  "text": "So that's two of them. Counting."
+ },
+ {
+  "id": "h0",
+  "text": "There's no train back. They wait for the night bus, and they share an orange."
+ },
+ {
+  "id": "h1",
+  "text": "He walks her to her gate. And there, he does the bravest thing he has done all year."
+ },
+ {
+  "id": "h2",
+  "text": "Would it be okay if... could I have a hug?",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "h3",
+  "text": "I thought you'd never ask.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 3.0,
+   "delivery.conversational": 1.5,
+   "delivery.tempo": -0.3
+  },
+  "who": "RUTH"
+ },
+ {
+  "id": "h4",
+  "text": "Nobody lets go first."
+ },
+ {
+  "id": "h5",
+  "text": "And somewhere, a number that nobody else could see goes back to zero."
+ },
+ {
+  "id": "h6",
+  "text": "On Friday he flies home. He doesn't tell anyone. He just knocks."
+ },
+ {
+  "id": "h7",
+  "text": "Dan? What is it? What's wrong?",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 1.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "MOM"
+ },
+ {
+  "id": "h8",
+  "text": "Nothing. Nothing's wrong, Mom.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "h9",
+  "text": "This time, he doesn't let go first."
+ },
+ {
+  "id": "h10",
+  "text": "Then he hugs Sam. Both arms. Much too long."
+ },
+ {
+  "id": "h11",
+  "text": "Okay. Okay, buddy. You can...",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.5,
+   "delivery.conversational": 2.0,
+   "pitch.pitch": 0.5
+  },
+  "who": "SAM"
+ },
+ {
+  "id": "h12",
+  "text": "And then Sam stops laughing, and holds on."
+ },
+ {
+  "id": "h13",
+  "text": "Somebody near you is counting too. They won't tell you. They'll say, good, busy."
+ },
+ {
+  "id": "h14",
+  "text": "You don't need the right words. It was never about words."
+ },
+ {
+  "id": "h15",
+  "text": "Just go first."
+ }
+]
