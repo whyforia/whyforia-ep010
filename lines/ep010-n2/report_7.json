@@ -1,0 +1,17 @@
+[
+  {
+    "id": "h8b",
+    "text": "He had a speech ready. He practised it on the plane. He can't find a single word of it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 52,
+        "ok": true,
+        "dur_s": 4.87,
+        "words_heard": 0.947,
+        "heard": "He had a speech ready. He practiced it on the plane. He can't find a single word of it.",
+        "gen_s": 4.5
+      }
+    ]
+  }
+]
